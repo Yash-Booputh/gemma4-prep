@@ -1,0 +1,5 @@
+# Project 01 uses only the shared deps — install those from the repo root:
+#   pip install -r ../requirements-common.txt
+# (listed here too so this folder is self-contained)
+ollama>=0.4.0
+gradio>=4.44.0
