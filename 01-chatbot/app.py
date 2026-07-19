@@ -44,15 +44,7 @@ def respond(message, history):
 
 with gr.Blocks(title="Gemma 4 Chatbot") as demo:
     gr.Markdown(f"# 💬 Gemma 4 Chatbot\nRunning **{DEFAULT_MODEL}** locally via Ollama.")
-    gr.ChatInterface(
-        fn=respond,
-        type="messages",
-        examples=[
-            "Explain what an open-weight model is, simply.",
-            "Give me 3 hackathon project ideas for Mauritius.",
-            "Write a haiku about the ocean.",
-        ],
-    )
+    gr.ChatInterface(fn=respond)
 
 
 if __name__ == "__main__":
@@ -60,4 +52,5 @@ if __name__ == "__main__":
     print(msg)
     if not ok:
         print("\n⚠️  Fix the above before the UI will work.\n")
-    demo.launch()
+    # Set GRADIO_SHARE=1 to also get a public link you can open from your phone.
+    demo.launch(share=os.environ.get("GRADIO_SHARE") == "1")

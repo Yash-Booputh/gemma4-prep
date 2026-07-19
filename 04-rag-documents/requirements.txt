@@ -1,4 +1,4 @@
 ollama>=0.4.0
-gradio>=4.44.0
+gradio>=6.0.0
 pypdf>=4.0.0     # read text out of PDFs
 numpy>=1.24.0    # cosine-similarity search over embeddings

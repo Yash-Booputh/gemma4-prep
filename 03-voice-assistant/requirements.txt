@@ -1,4 +1,4 @@
 ollama>=0.4.0
-gradio>=4.44.0
+gradio>=6.0.0
 faster-whisper>=1.0.0   # local speech-to-text
 pyttsx3>=2.90           # offline Windows text-to-speech (no download needed)

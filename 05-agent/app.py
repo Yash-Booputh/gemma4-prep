@@ -132,15 +132,7 @@ with gr.Blocks(title="Gemma 4 Agent") as demo:
         f"# 🤖 Gemma 4 Agent (tool use)\nRunning **{DEFAULT_MODEL}**. "
         "It can use a **calculator**, check the **time**, and **search the web**."
     )
-    gr.ChatInterface(
-        fn=agent_chat,
-        type="messages",
-        examples=[
-            "What is 1234 * 5678?",
-            "What time is it right now?",
-            "Search the web: latest news about Gemma 4",
-        ],
-    )
+    gr.ChatInterface(fn=agent_chat)
 
 
 if __name__ == "__main__":
